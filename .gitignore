@@ -1,0 +1,101 @@
+# Archives (ignore all zipped and compressed archives)
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tar.bz2
+*.rar
+*.gz
+*.bz2
+*.xz
+*.iso
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv
+env/
+venv/
+ENV/
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Data and models
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.joblib
+*.h5
+
+# OS
+Thumbs.db
+.DS_Store
+*.lnk
+$RECYCLE.BIN/
+
+# Installers
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.deb
+
+# Large media files
+*.mp4
+*.m4a
+*.mov
+*.avi
+*.flv
+
+# Output and temporary
+*.log
+/outputs/*
+/data/processed/*
+/tmp/
+/temp/
+/dist/
+/build/
